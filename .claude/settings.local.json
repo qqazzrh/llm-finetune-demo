@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash('d:/oneDrive/Career/Tech/Learning/ai playground/llm/.venv/Scripts/python.exe' -c ' *)"
+    ]
+  }
+}
